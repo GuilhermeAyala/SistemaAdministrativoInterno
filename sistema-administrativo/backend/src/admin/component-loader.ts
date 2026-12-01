@@ -1,6 +1,6 @@
 import { fileURLToPath } from 'node:url';
-
 import { ComponentLoader } from 'adminjs';
+import Colaboradores from 'src/ComponentesAdm/listaColaboradores';
 
 const componentLoader = new ComponentLoader();
 
@@ -10,7 +10,7 @@ const helloComponentPath = fileURLToPath(
 );
 
 const colaboradoresComponentPath = fileURLToPath(
-  new URL('../ComponentesAdm/listaColaboradores.js', import.meta.url),
+  new URL('../ComponentesAdm/testeColaboradores.js', import.meta.url),
 );
 
 const Components = {
